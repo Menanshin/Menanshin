@@ -88,7 +88,7 @@
             <rect
                 x="132"
                 y="30"
-                width="102.72"
+                width="92.96"
                 height="8"
                 rx="4"
                 fill="#A97BFF"
@@ -99,7 +99,7 @@
                 y="42"
                 text-anchor="end"
                 class="percentage"
-            >41.1%</text>
+            >37.2%</text>
             
             <circle
                 cx="20"
@@ -126,7 +126,7 @@
             <rect
                 x="132"
                 y="56"
-                width="84.67"
+                width="83.35"
                 height="8"
                 rx="4"
                 fill="#F1E05A"
@@ -137,7 +137,7 @@
                 y="68"
                 text-anchor="end"
                 class="percentage"
-            >33.9%</text>
+            >33.3%</text>
             
             <circle
                 cx="20"
@@ -164,7 +164,7 @@
             <rect
                 x="132"
                 y="82"
-                width="27.29"
+                width="33.78"
                 height="8"
                 rx="4"
                 fill="#3572A5"
@@ -175,7 +175,7 @@
                 y="94"
                 text-anchor="end"
                 class="percentage"
-            >10.9%</text>
+            >13.5%</text>
             
             <circle
                 cx="20"
@@ -202,7 +202,7 @@
             <rect
                 x="132"
                 y="108"
-                width="24.67"
+                width="29.36"
                 height="8"
                 rx="4"
                 fill="#E34C26"
@@ -213,7 +213,7 @@
                 y="120"
                 text-anchor="end"
                 class="percentage"
-            >9.9%</text>
+            >11.7%</text>
             
             <circle
                 cx="20"
@@ -240,7 +240,7 @@
             <rect
                 x="132"
                 y="134"
-                width="5.15"
+                width="5.53"
                 height="8"
                 rx="4"
                 fill="#563D7C"
@@ -251,7 +251,7 @@
                 y="146"
                 text-anchor="end"
                 class="percentage"
-            >2.1%</text>
+            >2.2%</text>
             
             <circle
                 cx="20"
@@ -289,7 +289,7 @@
                 y="172"
                 text-anchor="end"
                 class="percentage"
-            >1.1%</text>
+            >1.0%</text>
             
             <circle
                 cx="20"
@@ -327,7 +327,7 @@
                 y="198"
                 text-anchor="end"
                 class="percentage"
-            >0.5%</text>
+            >0.4%</text>
             
             <circle
                 cx="20"
@@ -365,7 +365,7 @@
                 y="224"
                 text-anchor="end"
                 class="percentage"
-            >0.4%</text>
+            >0.3%</text>
             
             <circle
                 cx="20"
